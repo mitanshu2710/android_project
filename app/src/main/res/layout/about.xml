@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#C29366">
+
+    <!-- Header Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#3B2321"
+        android:paddingHorizontal="12dp">
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_back_arrow"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="About"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white" />
+    </LinearLayout>
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Rounded Image -->
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+
+                android:scaleType="centerCrop"
+                android:background="@drawable/about_image"
+                android:clipToOutline="true"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Mission Section -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Our Mission"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#3B2321"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Our mission is to source the finest beans from around the world, roast them to perfection, and serve them with care. We believe in sustainability, ethical sourcing, and building lasting relationships with our farmers and customers….."
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Values Section -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Our Values"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#3B2321"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="We are dedicated to:\n\n- Quality: Ensuring every cup is a masterpiece.\n- Community: Creating a welcoming space for all.\n- Innovation: Continuously exploring new flavors and techniques.\n- Transparency: Sharing our journey and sourcing with our customers."
+                android:textSize="16sp"
+                android:textColor="#000000" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Navigation -->
+    <LinearLayout
+        android:id="@+id/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#2B1B13"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/nav_home"
+            android:layout_width="80dp"
+            android:layout_height="60dp"
+            android:gravity="center"
+            android:text="🏠\nHome"
+            android:textColor="@android:color/white" />
+
+        <TextView
+            android:layout_width="80dp"
+            android:layout_height="60dp"
+            android:gravity="center"
+            android:text="ℹ️\nAbout"
+            android:textColor="@android:color/white" />
+
+        <TextView
+            android:id="@+id/nav_profile"
+            android:layout_width="80dp"
+            android:layout_height="60dp"
+            android:gravity="center"
+            android:text="👤\nProfile"
+            android:textColor="@android:color/white" />
+
+        <TextView
+            android:id="@+id/nav_order"
+            android:layout_width="80dp"
+            android:layout_height="60dp"
+            android:gravity="center"
+            android:text="☕\nOrder"
+            android:textColor="@android:color/white" />
+
+        <TextView
+            android:id="@+id/nav_cart"
+            android:layout_width="80dp"
+            android:layout_height="60dp"
+            android:gravity="center"
+            android:text="🛒\nCart"
+            android:textColor="@android:color/white" />
+    </LinearLayout>
+
+</LinearLayout>

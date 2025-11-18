@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1062460639316",
+    "firebase_url": "https://fir-dd7b6nj-default-rtdb.firebaseio.com",
+    "project_id": "fir-dd7b6nj",
+    "storage_bucket": "fir-dd7b6nj.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1062460639316:android:41b14ffab8db61a3e945c1",
+        "android_client_info": {
+          "package_name": "com.example.database_learning"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD59I-LV20UoMbVJUg3ibNL4toJYjP9gyI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1062460639316:android:62504501bbb13883e945c1",
+        "android_client_info": {
+          "package_name": "com.example.ship__smile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD59I-LV20UoMbVJUg3ibNL4toJYjP9gyI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
